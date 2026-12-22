@@ -56,7 +56,7 @@ export default function Search({ initialState = "", initialCity = "" }) {
       <Dropdown id="state" label="Select state" value={state} list={states}
         onSelect={(s) => { setState(s); setCity(""); }} />
       <Dropdown id="city" label="Select city" value={city} list={cities}
-        disabled={!state || cities.loading} onSelect={setCity} />
+        disabled={!state} onSelect={setCity} />
       <button type="submit" id="searchBtn" className="btn">Search</button>
     </form>
   );
